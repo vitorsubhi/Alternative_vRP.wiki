@@ -1,3 +1,5 @@
+### Diretório Raiz
+
 ```
 ─ root : Diretório raiz do servidor.
      ├ artifacts : Diretório destinado aos artefatos.
@@ -21,8 +23,10 @@
               ├ [Scripts] : Diretório destinado aos scripts presentes no servidor.
               │
               └ [Smartphone] : Diretório destinado ao smartphone, dependências, e expansões.
+```
 
-
+### Resources
+```
 ─ resources : Os resources devem seguir a seguinte estrutura
          │
          ├ client-side: Uso de funções e métodos processados pelo cliente.
