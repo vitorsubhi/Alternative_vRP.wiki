@@ -1,4 +1,5 @@
-`─ root : Diretório raiz do servidor.
+```
+─ root : Diretório raiz do servidor.
      ├ artifacts : Diretório destinado aos artefatos.
      │
      ├ (Arquivos de configuração)
@@ -45,4 +46,5 @@
                  ├ js : subdiretório js (apenas quando existir mais de um script em Javascript)
                  │ └ jquery.js : Padrão.
                  │   
-                 └ index.html : Padrão.`
+                 └ index.html : Padrão.
+```
